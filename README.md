@@ -1,4 +1,7 @@
 # Modelamiento y construcción de una base de datos — ANFP
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 Este proyecto corresponde a la **Evaluación Final Transversal (EFT) — Semana 9** de la asignatura **Modelamiento de
 Bases de Datos** (PRY2204). Consiste en diseñar el modelo de datos de una asociación de fútbol (MER, MER extendido y
